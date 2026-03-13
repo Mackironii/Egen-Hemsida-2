@@ -1,0 +1,184 @@
+body{
+    background-image: url(Bilder/pexels-pixabay-414660.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-color:  #FFB1C9;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+h1 a{
+    color: #ffd8e4;
+    -webkit-text-stroke-color: #FF87AD;
+    -webkit-text-stroke-width: 0.8px;
+    font-size: 36px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+
+header{
+    border-block: solid #FFE4EC;
+    background-color: #fff2f6;
+    opacity: 0.95;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+h1{
+    margin: 0;
+    padding-top: 10px;
+    text-align: center;
+}
+
+nav{
+    border: #FFB1C9 solid;
+    background-color: #fff2f6;
+    border-radius: 5%;
+    width: 60%;
+    margin: auto;
+}
+
+nav section{
+    margin-right: 10%;
+    margin-left: 5%;
+}
+
+img{
+    max-width: 175px;
+    height: auto;
+    border-radius: 25%;
+    border: solid #FFE4EC;
+}
+
+div{
+    border-block: outset #fff2f6;
+    border-radius: 25%;
+    border-bottom-width: 5px;
+    background-color: #fff2f6;
+    padding-top: 20px;
+    font-size: large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #313131;
+}
+
+.flowers{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.flower-card{
+    background-color: #fff2f6;
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+}
+
+.about_info,
+.contact_info{
+    width: 40%;
+    margin: auto;
+}
+
+h2 button{
+    color: #FFE4EC;
+    border:#FFB1C9 outset;
+    background-color: #fff2f6;
+    -webkit-text-stroke-color: #FF87AD;
+    -webkit-text-stroke-width: 0.5px;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 0%;
+    text-decoration: none;
+}
+
+h2 button:hover{
+    background-color: #fff2f6;
+    color: #FFB1C9;
+    border: #FF87AD inset;
+    -webkit-text-stroke-color: #FF87AD;
+    -webkit-text-stroke-width: 0.5px;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 0%;
+    text-decoration: none;
+}
+
+div button{
+    margin-bottom: 25px;
+}
+
+.SideMenu{
+    height: 100%;
+    width: 0;
+    left: 0;
+    top: 0;
+    position: fixed;
+    background-color: #fff2f6;
+    overflow-x: hidden;
+    padding-top: 60px;
+    color: #ffd2e0;
+    border:#FFB1C9 solid;
+    -webkit-text-stroke-color: #FF87AD;
+    -webkit-text-stroke-width: 0.5px;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 0%;
+    transition: 0.4s;
+}
+
+.SideMenu button{
+    background-color: #fff2f6;
+    color: #FFE4EC;
+    border:#FFB1C9 inset;
+    -webkit-text-stroke-color: #FF87AD;
+    -webkit-text-stroke-width: 0.5px;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 0%;
+    text-decoration: none;
+}
+
+.SideMenu button:hover{
+    background-color: #fff2f6;
+    color: #FFB1C9;
+    border: #FF87AD inset;
+    -webkit-text-stroke-color: #FF87AD;
+    -webkit-text-stroke-width: 0.5px;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-radius: 0%;
+    text-decoration: none;
+}
+
+.SideMenu a{
+    display: block;
+    text-decoration: none;
+    color: #FFE4EC;
+    -webkit-text-stroke-color: #FF87AD;
+    -webkit-text-stroke-width: 0.5px;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-top: #FF87AD solid;
+    border-radius: 0%;
+}
+
+.SideMenu a.bottomselect{
+    border-bottom: #FF87AD solid;
+}
+
+.SideMenu a:hover{
+    display: block;
+    text-decoration: none;
+    color: #FFB1C9;
+    -webkit-text-stroke-color: #FF87AD;
+    -webkit-text-stroke-width: 0.5px;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border-top: #FF87AD solid;
+    border-radius: 0%;
+}
+
